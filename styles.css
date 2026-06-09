@@ -1,0 +1,495 @@
+.intro-page {
+  background:
+    radial-gradient(circle at top, rgba(255, 235, 190, 0.5), transparent 35%),
+    linear-gradient(135deg, #3b2418, #140c08);
+  color: #3b2418;
+  font-family: "IM Fell English", Georgia, serif;
+}
+
+/* Header */
+
+.scroll-header {
+  text-align: center;
+  padding: 35px 20px 20px;
+  color: #f8e7bf;
+}
+
+.tiny-heading {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.78rem;
+  margin: 0 0 10px;
+  color: #d8b878;
+}
+
+.scroll-header h1 {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 2.7rem;
+  margin: 0;
+  color: #f8e7bf;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.55);
+}
+
+.subtitle {
+  color: #e4c993;
+  font-style: italic;
+}
+
+/* Navigation */
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+.site-nav a {
+  background: #ead3a2;
+  color: #3b2418;
+  text-decoration: none;
+  padding: 10px 17px;
+  border-radius: 999px;
+  border: 2px solid #8b5a2b;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+  background: #fff0c9;
+  color: #1f120b;
+}
+
+/* Main scroll area */
+
+.scroll-main {
+  max-width: 58em;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+/* Old burnt paper card */
+
+.old-page {
+  position: relative;
+  background:
+    radial-gradient(circle at top left, rgba(120, 64, 25, 0.22), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(120, 64, 25, 0.2), transparent 30%),
+    linear-gradient(135deg, #f7e5b7, #ead09a, #f8e8bd);
+  border: 4px solid #8b5a2b;
+  border-radius: 18px;
+  padding: 42px;
+  box-shadow:
+    0 0 0 8px rgba(80, 42, 18, 0.35),
+    0 20px 40px rgba(0, 0, 0, 0.45),
+    inset 0 0 35px rgba(104, 55, 22, 0.25);
+}
+
+/* Burnt corner illusion */
+
+.old-page::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 2px dashed rgba(92, 52, 24, 0.35);
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+.old-page::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 0% 0%, rgba(55, 25, 10, 0.45), transparent 13%),
+    radial-gradient(circle at 100% 0%, rgba(55, 25, 10, 0.35), transparent 12%),
+    radial-gradient(circle at 0% 100%, rgba(55, 25, 10, 0.4), transparent 14%),
+    radial-gradient(circle at 100% 100%, rgba(55, 25, 10, 0.5), transparent 16%);
+  border-radius: 14px;
+  pointer-events: none;
+}
+
+/* Layout inside page */
+
+.storybook-layout {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 34px;
+  align-items: center;
+}
+
+.book-cover-box {
+  flex: 1;
+  background: rgba(255, 246, 220, 0.65);
+  border: 3px solid #8b5a2b;
+  border-radius: 12px;
+  padding: 14px;
+  transform: rotate(-2deg);
+  box-shadow: 8px 8px 0 rgba(92, 52, 24, 0.22);
+}
+
+.book-cover-box img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+  filter: sepia(25%);
+}
+
+.image-note {
+  font-size: 0.82rem;
+  text-align: center;
+  margin: 8px 0 0;
+  color: #5a3218;
+}
+
+.intro-text {
+  flex: 2;
+}
+
+.once {
+  font-style: italic;
+  font-size: 1.25rem;
+  color: #6e3d1d;
+  margin-top: 0;
+}
+
+.intro-text h2 {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 2rem;
+  color: #4a2411;
+  border-bottom: 2px solid #8b5a2b;
+  padding-bottom: 8px;
+}
+
+.intro-text p {
+  font-size: 1.15rem;
+  line-height: 1.45;
+  text-align: left;
+  max-width: 42em;
+}
+
+/* Button */
+
+.reading-button {
+  display: inline-block;
+  margin-top: 12px;
+  background: #5a3218;
+  color: #f8e7bf;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 6px;
+  border: 2px solid #2b160b;
+  font-family: "Cinzel", Georgia, serif;
+  font-weight: 600;
+  box-shadow: 3px 3px 0 rgba(55, 25, 10, 0.35);
+}
+
+.reading-button:hover,
+.reading-button:focus {
+  background: #7b4826;
+}
+
+/* Footer */
+
+.scroll-footer {
+  text-align: center;
+  background: #21120b;
+  color: #f8e7bf;
+  padding: 30px 20px;
+  margin-top: 45px;
+  border-top: 4px solid #8b5a2b;
+}
+
+.scroll-footer p {
+  text-align: center;
+  max-width: none;
+}
+
+.scroll-footer a {
+  color: #ffe3a3;
+}
+
+/* Mobile */
+
+@media screen and (max-width: 760px) {
+  .scroll-header h1 {
+    font-size: 2rem;
+  }
+
+  .old-page {
+    padding: 26px;
+  }
+
+  .storybook-layout {
+    flex-direction: column;
+  }
+
+  .book-cover-box {
+    max-width: 260px;
+  }
+
+  .intro-text h2 {
+    font-size: 1.7rem;
+  }
+
+  .site-nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .site-nav a {
+    width: 190px;
+  }
+}
+
+/* Old Storybook Style for Chapter Pages */
+
+.chapter-page {
+  background:
+    radial-gradient(circle at top, rgba(255, 235, 190, 0.5), transparent 35%),
+    linear-gradient(135deg, #3b2418, #140c08);
+  color: #3b2418;
+  font-family: "IM Fell English", Georgia, serif;
+}
+
+/* Chapter header */
+
+.chapter-page header {
+  text-align: center;
+  padding: 35px 20px 20px;
+  color: #f8e7bf;
+  background: transparent;
+  border-bottom: none;
+}
+
+.chapter-page header h1 {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 2.5rem;
+  margin: 0;
+  color: #f8e7bf;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.55);
+}
+
+.chapter-page .subtitle {
+  color: #e4c993;
+  font-style: italic;
+}
+
+/* Chapter navigation */
+
+.chapter-page .site-nav {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+.chapter-page .site-nav a {
+  background: #ead3a2;
+  color: #3b2418;
+  text-decoration: none;
+  padding: 10px 17px;
+  border-radius: 999px;
+  border: 2px solid #8b5a2b;
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.chapter-page .site-nav a:hover,
+.chapter-page .site-nav a:focus {
+  background: #fff0c9;
+  color: #1f120b;
+}
+
+/* Main chapter area */
+
+.chapter-page main {
+  max-width: 58em;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+/* Old burnt page chapter card */
+
+.chapter-page .content-card {
+  position: relative;
+  background:
+    radial-gradient(circle at top left, rgba(120, 64, 25, 0.22), transparent 25%),
+    radial-gradient(circle at bottom right, rgba(120, 64, 25, 0.2), transparent 30%),
+    linear-gradient(135deg, #f7e5b7, #ead09a, #f8e8bd);
+  border: 4px solid #8b5a2b;
+  border-radius: 18px;
+  padding: 42px;
+  box-shadow:
+    0 0 0 8px rgba(80, 42, 18, 0.35),
+    0 20px 40px rgba(0, 0, 0, 0.45),
+    inset 0 0 35px rgba(104, 55, 22, 0.25);
+}
+
+/* Inside paper border */
+
+.chapter-page .content-card::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 2px dashed rgba(92, 52, 24, 0.35);
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+/* Burnt corners */
+
+.chapter-page .content-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 0% 0%, rgba(55, 25, 10, 0.45), transparent 13%),
+    radial-gradient(circle at 100% 0%, rgba(55, 25, 10, 0.35), transparent 12%),
+    radial-gradient(circle at 0% 100%, rgba(55, 25, 10, 0.4), transparent 14%),
+    radial-gradient(circle at 100% 100%, rgba(55, 25, 10, 0.5), transparent 16%);
+  border-radius: 14px;
+  pointer-events: none;
+}
+
+/* Keep text above the burnt corner layer */
+
+.chapter-page .content-card h2,
+.chapter-page .content-card p,
+.chapter-page .content-card figure,
+.chapter-page .content-card pre {
+  position: relative;
+  z-index: 1;
+}
+
+/* Chapter title */
+
+.chapter-page h2 {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 2rem;
+  color: #4a2411;
+  border-bottom: 2px solid #8b5a2b;
+  padding-bottom: 8px;
+}
+
+/* Chapter paragraphs */
+
+.chapter-page p {
+  font-size: 1.12rem;
+  line-height: 1.45;
+  text-align: left;
+  max-width: 45em;
+}
+
+/* Chapter images */
+
+.chapter-page .chapter-image {
+  width: 230px;
+  max-width: 42%;
+  margin-bottom: 16px;
+  background: rgba(255, 246, 220, 0.65);
+  border: 3px solid #8b5a2b;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 8px 8px 0 rgba(92, 52, 24, 0.22);
+}
+
+.chapter-page .chapter-image img {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+  filter: sepia(25%);
+}
+
+.chapter-page .chapter-image.right {
+  float: right;
+  margin-left: 24px;
+  transform: rotate(2deg);
+}
+
+.chapter-page .chapter-image.left {
+  float: left;
+  margin-right: 24px;
+  transform: rotate(-2deg);
+}
+
+.chapter-page figcaption {
+  font-size: 0.82rem;
+  text-align: center;
+  margin-top: 8px;
+  color: #5a3218;
+}
+
+/* Poem / special text blocks */
+
+.chapter-page .story-poem {
+  position: relative;
+  z-index: 1;
+  font-family: "IM Fell English", Georgia, serif;
+  font-size: 1.05rem;
+  line-height: 1.4;
+  background: rgba(255, 246, 220, 0.55);
+  border-left: 5px solid #8b5a2b;
+  border-radius: 8px;
+  padding: 14px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+/* Footer */
+
+.chapter-page footer {
+  text-align: center;
+  background: #21120b;
+  color: #f8e7bf;
+  padding: 30px 20px;
+  margin-top: 45px;
+  border-top: 4px solid #8b5a2b;
+}
+
+.chapter-page footer p {
+  text-align: center;
+  max-width: none;
+}
+
+.chapter-page footer a {
+  color: #ffe3a3;
+}
+
+/* Mobile chapter style */
+
+@media screen and (max-width: 760px) {
+  .chapter-page header h1 {
+    font-size: 2rem;
+  }
+
+  .chapter-page .content-card {
+    padding: 26px;
+  }
+
+  .chapter-page .chapter-image,
+  .chapter-page .chapter-image.right,
+  .chapter-page .chapter-image.left {
+    float: none;
+    display: block;
+    width: 260px;
+    max-width: 90%;
+    margin: 0 auto 22px auto;
+    transform: none;
+  }
+
+  .chapter-page .site-nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .chapter-page .site-nav a {
+    width: 190px;
+  }
+}
